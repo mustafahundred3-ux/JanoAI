@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Jano AI</string>
+    <string name="accessibility_service_label">Jano AI</string>
+    <string name="accessibility_service_description">Reads screen content and performs tap, swipe, and typing actions requested by the user using Gemini API.</string>
+</resources>
