@@ -1,0 +1,22 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+*.apk
+*.aab
+*.dex
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Keystores / secrets
+*.jks
+*.keystore
+keystore.properties
